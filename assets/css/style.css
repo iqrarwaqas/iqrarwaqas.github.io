@@ -144,9 +144,9 @@ a:hover { text-decoration-thickness: 2px; }
 .links a:hover { color: var(--accent); }
 
 /* Hero figure */
-.hero-fig { display: grid; gap: 8px; }
+.hero-fig { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; min-width: 0; }
 .hero-fig img,
-.hero-fig video { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.hero-fig video { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
 .hero-fig img { background: #000; }
 .hero-fig video { aspect-ratio: 16 / 9; background: #edf3fa; }
 .hero-fig figcaption, .plot figcaption { color: var(--muted); font-size: 0.9rem; line-height: 1.5; margin-top: 4px; }
@@ -253,7 +253,7 @@ details.bib[open] { flex-basis: 100%; }
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .hero { padding-block: 40px; }
-  .hero .wrap { grid-template-columns: 1fr; gap: 36px; }
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .section { padding-block: 40px; }
   .section .wrap { grid-template-columns: 1fr; }
   .section-label { position: static; }
