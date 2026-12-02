@@ -80,9 +80,20 @@
         </div>
 
         <figure class="hero-fig">
-          <div class="cols mono" aria-hidden="true"><span>Input</span><span>Ground truth</span><span>Prediction</span><span>Grad-CAM</span></div>
-          <img src="assets/img/tamis-pidray.jpg" width="1100" height="1099" alt="Four baggage X-ray scans from the PIDray test set, each shown with its ground-truth mask, the mask predicted by TAMIS, and a Grad-CAM attention map. The threats are two guns, a knife and a hammer.">
-          <figcaption>TAMIS on PIDray test samples: guns, a knife and a hammer segmented in cluttered bags.</figcaption>
+          <video
+            src="assets/video/seg-itaml.mp4"
+            width="1920"
+            height="1080"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+            preload="metadata"
+            aria-label="Animation of Seg-ITAML meta-learning showing task loss curves in 3D space and a meta-update shifting the shared meta-model between task optima.">
+            Your browser does not support embedded MP4 videos.
+          </video>
+          <figcaption>Seg-ITAML meta-update: moving the shared meta-model between task optima across incremental tasks.</figcaption>
         </figure>
       </div>
     </section>
